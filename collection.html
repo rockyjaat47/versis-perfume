@@ -12,9 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
+<div class="ptrans"></div><div class="cursor"></div><div class="cursor-dot"></div>
 <div class="loader"><span class="gold">VS</span></div>
 <header class="nav">
   <div class="container">
@@ -32,9 +33,10 @@
 </header>
 <main>
 <section class="page-hero center">
-  <div class="container">
+  <div class="hero-bg" data-speed="0.2" style="background-image:url(https://images.unsplash.com/photo-1585644156378-72d15fa33be5?auto=format&fit=crop&w=1800&q=72);opacity:.2"></div>
+  <div class="container" style="position:relative;z-index:2">
     <p class="eyebrow reveal">The Collection</p>
-    <h1 class="reveal d1">Signature <em class="gold">Scents</em></h1>
+    <h1 class="split reveal">Signature <em class="gold">Scents</em></h1>
     <div class="divider reveal d1"></div>
     <p class="lead reveal d2">Two fragrances, two personalities. Find the one that tells your story.</p>
   </div>
@@ -42,13 +44,14 @@
 
 <div class="container">
   <article class="product" id="smoked-vanilla">
-    <div class="p-visual reveal" style="--glow:rgba(201,141,58,.3)">
+    <div class="p-visual photo tilt reveal" style="--glow:rgba(201,141,58,.3)">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1547070451-ce386c65160a?auto=format&fit=crop&w=1000&q=72" alt="">
       <span class="num">N° 01</span>
       <div data-bottle="vanilla"></div>
       <span class="for">For Him</span>
     </div>
     <div class="p-info">
-      <p class="eyebrow reveal">For Him · Eau de Parfum</p>
+      <p class="eyebrow reveal">For Him · Eau de Parfum · 100 ml</p>
       <h2 class="reveal d1">Smoked <span class="gold">Vanilla</span></h2>
       <p class="quote reveal d1">"Not for everyone. Only for those who dare to stand apart."</p>
       <p class="lead reveal d2">Real style is silent, but your fragrance speaks louder. Smoked Vanilla is a bold, sophisticated blend of rich, warm vanilla and deep smoky accords, finished with amber and woods. Made for the man who is remembered long after he leaves the room.</p>
@@ -57,9 +60,21 @@
         <div><dt>Heart</dt><dd>Rich &amp; warm vanilla, amber</dd></div>
         <div><dt>Base</dt><dd>Sensual woods, musk</dd></div>
       </dl>
+      <div class="bars reveal d2">
+        <div class="bar">Sweet<i style="--v:.8"></i><b>80</b></div>
+        <div class="bar">Smoky<i style="--v:.85"></i><b>85</b></div>
+        <div class="bar">Woody<i style="--v:.7"></i><b>70</b></div>
+        <div class="bar">Intensity<i style="--v:.9"></i><b>90</b></div>
+      </div>
+      <div class="strip reveal d3">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1682482003115-b6abbd9e6834?auto=format&fit=crop&w=400&q=72" alt="Vanilla"><span class="cap">Vanilla</span></div>
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1556388275-bb5585725aca?auto=format&fit=crop&w=400&q=72" alt="Smoke"><span class="cap">Smoke</span></div>
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1594896733292-9a77b5809c63?auto=format&fit=crop&w=400&q=72" alt="Amber"><span class="cap">Amber</span></div>
+      </div>
       <div class="meta reveal d3">
         <div><small>Character</small><b>Bold · Warm · Intense</b></div>
         <div><small>Best For</small><b>Evenings &amp; Occasions</b></div>
+        <div><small>Season</small><b>Autumn · Winter</b></div>
       </div>
       <div class="hero-actions reveal d3">
         <a href="https://wa.me/919311794300?text=Hello%20VERSIS%2C%20I%20want%20to%20order%20SMOKED%20VANILLA." target="_blank" rel="noopener" class="btn btn-solid">Order on WhatsApp</a>
@@ -69,13 +84,14 @@
   </article>
 
   <article class="product rev" id="velvet-blush">
-    <div class="p-visual reveal" style="--glow:rgba(239,167,176,.25)">
+    <div class="p-visual photo tilt reveal" style="--glow:rgba(239,167,176,.25)">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1615423525118-a7e9ede8b680?auto=format&fit=crop&w=1000&q=72" alt="">
       <span class="num">N° 02</span>
       <div data-bottle="blush"></div>
       <span class="for">For Her</span>
     </div>
     <div class="p-info">
-      <p class="eyebrow reveal">For Her · Eau de Parfum</p>
+      <p class="eyebrow reveal">For Her · Eau de Parfum · 100 ml</p>
       <h2 class="reveal d1">Velvet <span class="gold">Blush</span></h2>
       <p class="quote reveal d1">"She doesn't need to be loud to be unforgettable."</p>
       <p class="lead reveal d2">Some fragrances don't just smell beautiful, they create memories. Velvet Blush is a soft, elegant expression of femininity: delicate florals resting on a smooth, sensual base. A touch of luxury for every moment.</p>
@@ -84,9 +100,21 @@
         <div><dt>Heart</dt><dd>Rose petals, blush blossoms</dd></div>
         <div><dt>Base</dt><dd>Vanilla, white musk</dd></div>
       </dl>
+      <div class="bars reveal d2">
+        <div class="bar">Floral<i style="--v:.9"></i><b>90</b></div>
+        <div class="bar">Sweet<i style="--v:.65"></i><b>65</b></div>
+        <div class="bar">Fresh<i style="--v:.6"></i><b>60</b></div>
+        <div class="bar">Softness<i style="--v:.85"></i><b>85</b></div>
+      </div>
+      <div class="strip reveal d3">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1502736842968-bcaab72d0700?auto=format&fit=crop&w=400&q=72" alt="Roses"><span class="cap">Rose</span></div>
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1585768750637-ada36319a484?auto=format&fit=crop&w=400&q=72" alt="Petals"><span class="cap">Petals</span></div>
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1616303559261-095c884e7fd6?auto=format&fit=crop&w=400&q=72" alt="Blush petal"><span class="cap">Musk</span></div>
+      </div>
       <div class="meta reveal d3">
         <div><small>Character</small><b>Soft · Elegant · Feminine</b></div>
         <div><small>Best For</small><b>Day &amp; Night</b></div>
+        <div><small>Season</small><b>All Seasons</b></div>
       </div>
       <div class="hero-actions reveal d3">
         <a href="https://wa.me/919311794300?text=Hello%20VERSIS%2C%20I%20want%20to%20order%20VELVET%20BLUSH." target="_blank" rel="noopener" class="btn btn-solid">Order on WhatsApp</a>
@@ -96,16 +124,49 @@
   </article>
 </div>
 
-<section class="cta">
+<section>
   <div class="container">
-    <p class="eyebrow reveal">Can't Decide?</p>
-    <h2 class="reveal d1">Get <span class="gold">Both</span>. One Luxury Experience.</h2>
-    <p class="lead reveal d2" style="margin:20px auto 0">Perfect as a couple's gift: Smoked Vanilla for him, Velvet Blush for her.</p>
-    <div class="hero-actions reveal d2">
-      <a href="https://wa.me/919311794300?text=Hello%20VERSIS%2C%20I%20want%20to%20order%20the%20COMBO%20(Smoked%20Vanilla%20%2B%20Velvet%20Blush)." target="_blank" rel="noopener" class="btn btn-solid">Order the Combo</a>
+    <div class="center">
+      <p class="eyebrow reveal">Side by Side</p>
+      <h2 class="reveal d1">Find Your <span class="gold">Match</span></h2>
+    </div>
+    <div class="reveal d2" style="overflow-x:auto">
+      <table class="compare">
+        <thead><tr><td></td><th class="gold">Smoked Vanilla</th><th class="gold">Velvet Blush</th></tr></thead>
+        <tbody>
+          <tr><td>Made For</td><td>Him</td><td>Her</td></tr>
+          <tr><td>Mood</td><td>Bold, confident, magnetic</td><td>Soft, graceful, romantic</td></tr>
+          <tr><td>Key Notes</td><td>Vanilla, smoke, amber, woods</td><td>Rose, florals, vanilla, musk</td></tr>
+          <tr><td>Wear It To</td><td>Dinners, parties, date nights</td><td>Office, brunches, celebrations</td></tr>
+          <tr><td>Size</td><td>100 ml Eau de Parfum</td><td>100 ml Eau de Parfum</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
-</section></main>
+</section>
+
+<section class="story">
+  <div class="container gift">
+    <div class="img reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1518343161123-c7e9ab4dc4da?auto=format&fit=crop&w=900&q=72" alt="Dark florals"></div>
+    <div>
+      <p class="eyebrow reveal">The Perfect Gift</p>
+      <h2 class="reveal d1">Gift a <span class="gold">Memory</span></h2>
+      <div class="divider reveal d1"></div>
+      <p class="lead reveal d2">A fragrance is the most personal gift you can give. Make birthdays, anniversaries and festivals unforgettable with VERSIS.</p>
+      <ul class="list-gold reveal d2">
+        <li>Couple's combo: Smoked Vanilla + Velvet Blush</li>
+        <li>Elegant, gift-ready packaging</li>
+        <li>Bulk &amp; corporate gifting on request</li>
+        <li>Personal help choosing the right scent</li>
+      </ul>
+      <div class="hero-actions reveal d3">
+        <a href="https://wa.me/919311794300?text=Hello%20VERSIS%2C%20I%20want%20to%20order%20the%20COMBO%20(Smoked%20Vanilla%20%2B%20Velvet%20Blush)." target="_blank" rel="noopener" class="btn btn-solid">Order the Combo</a>
+        <a href="contact.html?p=Combo%20(Both)" class="btn btn-ghost">Gifting Enquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 <footer>
   <div class="container">
     <div class="foot-grid">
@@ -136,6 +197,6 @@
 <a class="wa-float" href="https://wa.me/919311794300?text=Hello%20VERSIS%20Perfumes%2C%20I%20want%20to%20know%20more%20about%20your%20fragrances." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

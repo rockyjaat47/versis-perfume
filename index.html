@@ -12,9 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
+<div class="ptrans"></div><div class="cursor"></div><div class="cursor-dot"></div>
 <div class="loader"><span class="gold">VS</span></div>
 <header class="nav">
   <div class="container">
@@ -32,10 +33,12 @@
 </header>
 <main>
 <section class="hero">
+  <div class="hero-bg" data-speed="0.25" style="background-image:url(https://images.unsplash.com/photo-1616684553549-d8c5873a1876?auto=format&fit=crop&w=1800&q=72)"></div>
+  <canvas id="particles"></canvas>
   <div class="container hero-grid">
     <div>
       <p class="eyebrow reveal">Premium Fragrances for Him &amp; Her</p>
-      <h1 class="reveal d1">Luxury in <em class="gold">Every</em> Drop.</h1>
+      <h1 class="split reveal">Luxury in <em class="gold">Every</em> Drop.</h1>
       <div class="divider reveal d1"></div>
       <p class="lead reveal d2">Elegance isn't just what you wear. It's what people remember when you leave. Discover VERSIS, two signature scents crafted to make every moment unforgettable.</p>
       <div class="hero-actions reveal d3">
@@ -45,6 +48,7 @@
     </div>
     <div class="hero-visual reveal d2">
       <div class="hero-ring"></div>
+      <svg class="hero-badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">LUXURY IN EVERY DROP ✦ VERSIS PERFUMES ✦ </textPath></text><text x="60" y="68" text-anchor="middle" style="font-family:'Cormorant Garamond',serif;font-size:24px;letter-spacing:0">VS</text></svg>
       <div data-bottle="vanilla" class="b1"></div>
       <div data-bottle="blush" class="b2"></div>
     </div>
@@ -54,8 +58,8 @@
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Discover Your Signature Scent</span><span>Smoked Vanilla</span><span>Velvet Blush</span><span>Luxury in Every Drop</span>
-    <span>Discover Your Signature Scent</span><span>Smoked Vanilla</span><span>Velvet Blush</span><span>Luxury in Every Drop</span>
+    <span>Discover Your Signature Scent</span><span>Smoked Vanilla</span><span>Velvet Blush</span><span>Luxury in Every Drop</span><span>Crafted to be Remembered</span>
+    <span>Discover Your Signature Scent</span><span>Smoked Vanilla</span><span>Velvet Blush</span><span>Luxury in Every Drop</span><span>Crafted to be Remembered</span>
   </div>
 </div>
 
@@ -68,17 +72,17 @@
       <p class="lead reveal d2">One for the man who dares to stand apart. One for the woman who doesn't need to be loud to be unforgettable.</p>
     </div>
     <div class="cards">
-      <article class="card reveal" style="--glow:rgba(201,141,58,.28)">
+      <article class="card tilt reveal" style="--glow:rgba(201,141,58,.28)">
         <div data-bottle="vanilla"></div>
-        <span class="tag">For Him · Eau de Parfum</span>
+        <span class="tag">N° 01 · For Him · Eau de Parfum</span>
         <h3>Smoked Vanilla</h3>
         <p>Bold, warm &amp; intense. Rich vanilla wrapped in deep smoky accords, made for confidence that lingers.</p>
         <div class="notes"><span class="chip">Vanilla</span><span class="chip">Smoke</span><span class="chip">Amber</span><span class="chip">Woods</span></div>
         <a href="collection.html#smoked-vanilla" class="btn btn-ghost">Discover</a>
       </article>
-      <article class="card reveal d1" style="--glow:rgba(239,167,176,.22)">
+      <article class="card tilt reveal d1" style="--glow:rgba(239,167,176,.22)">
         <div data-bottle="blush"></div>
-        <span class="tag">For Her · Eau de Parfum</span>
+        <span class="tag">N° 02 · For Her · Eau de Parfum</span>
         <h3>Velvet Blush</h3>
         <p>Soft, elegant &amp; irresistibly feminine. A delicate floral embrace that turns moments into memories.</p>
         <div class="notes"><span class="chip">Florals</span><span class="chip">Rose</span><span class="chip">Musk</span><span class="chip">Vanilla</span></div>
@@ -88,24 +92,98 @@
   </div>
 </section>
 
-<section class="story">
+<section class="story" style="padding-top:110px">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow reveal">The Olfactory Journey</p>
+      <h2 class="reveal d1">Born from <span class="gold">Rare Notes</span></h2>
+      <div class="divider reveal d1"></div>
+      <p class="lead reveal d2">Every VERSIS fragrance is a story told in layers. These are the ingredients that give our scents their soul.</p>
+    </div>
+    <div class="notes-grid">
+      <div class="note-card reveal">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1682482198446-4cbf92f85a4b?auto=format&fit=crop&w=700&q=72" alt="Vanilla pods"><span class="cap">Heart Note</span></div>
+        <svg class="ill draw" viewBox="0 0 64 64"><path pathLength="1" d="M12 54C22 40 32 24 50 8"/><path pathLength="1" d="M16 57C26 43 37 27 53 11"/><path pathLength="1" d="M42 38c-6-2-9 4-4 7-4 3 0 8 4 5 1 5 7 4 6-1 5 1 6-5 1-6 3-4-2-7-5-4-1-5-7-4-6 0z"/><circle pathLength="1" cx="42.5" cy="44" r="1.6"/></svg>
+        <div class="body"><small>Warm · Sweet</small><h4>Vanilla</h4><p>Creamy, comforting and addictive. The golden heart of Smoked Vanilla.</p></div>
+      </div>
+      <div class="note-card reveal d1">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1502736842968-bcaab72d0700?auto=format&fit=crop&w=700&q=72" alt="Pink roses"><span class="cap">Heart Note</span></div>
+        <svg class="ill draw" viewBox="0 0 64 64"><path pathLength="1" d="M32 30c3 0 4 3 2 5-3 3-8 1-8-3 0-6 7-9 12-6 6 4 5 13-2 16-8 3-16-3-15-11 1-9 9-14 17-12"/><path pathLength="1" d="M19 26c-4 11 2 22 13 22s17-9 13-19"/><path pathLength="1" d="M32 48v12"/><path pathLength="1" d="M32 55c-6-1-9-5-9-5 5-1 9 2 9 5z"/></svg>
+        <div class="body"><small>Floral · Romantic</small><h4>Rose Petals</h4><p>Soft blush blossoms that give Velvet Blush its graceful femininity.</p></div>
+      </div>
+      <div class="note-card reveal d2">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1556388275-bb5585725aca?auto=format&fit=crop&w=700&q=72" alt="Smoke"><span class="cap">Top Note</span></div>
+        <svg class="ill draw" viewBox="0 0 64 64"><path pathLength="1" d="M28 60c-6-8 6-12 0-20s6-12 0-20c-4-6 2-10 4-14"/><path pathLength="1" d="M38 60c-5-7 5-10 0-17s5-10 0-17"/><path pathLength="1" d="M20 58c-4-5 4-8 0-13"/></svg>
+        <div class="body"><small>Deep · Mysterious</small><h4>Smoky Accords</h4><p>A dark, magnetic trail for the ones who walk in and own the room.</p></div>
+      </div>
+      <div class="note-card reveal d3">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1594896733292-9a77b5809c63?auto=format&fit=crop&w=700&q=72" alt="Golden amber texture"><span class="cap">Base Note</span></div>
+        <svg class="ill draw" viewBox="0 0 64 64"><polygon pathLength="1" points="32,6 48,20 42,46 22,46 16,20"/><polyline pathLength="1" points="16,20 32,26 48,20"/><line pathLength="1" x1="32" y1="26" x2="32" y2="46"/><path pathLength="1" d="M8 54h48M14 59h36"/></svg>
+        <div class="body"><small>Rich · Sensual</small><h4>Amber &amp; Woods</h4><p>A glowing, woody base that keeps the fragrance close to your skin.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="bg" data-speed="0.2" style="background-image:url(https://images.unsplash.com/photo-1696255400336-05e8eb84f01a?auto=format&fit=crop&w=1800&q=72)"></div>
+  <div class="container">
+    <blockquote class="reveal">"A man is remembered by his personality, his confidence, and the <span class="gold">fragrance he leaves behind.</span>"</blockquote>
+    <cite class="reveal d1">The VERSIS Philosophy</cite>
+  </div>
+</section>
+
+<section>
   <div class="container story-grid">
-    <div class="monogram reveal"><span class="gold">VS</span></div>
+    <div class="collage">
+      <div class="img reveal c1"><img loading="lazy" src="https://images.unsplash.com/photo-1546572797-e8c933a75a1f?auto=format&fit=crop&w=900&q=72" alt="Man in a suit"></div>
+      <div class="img reveal d2 c2"><img loading="lazy" src="https://images.unsplash.com/photo-1529223720180-6baa28016aa7?auto=format&fit=crop&w=700&q=72" alt="Rose in the dark"></div>
+      <div class="seal reveal d3">VS</div>
+    </div>
     <div>
       <p class="eyebrow reveal">Our Story</p>
       <h2 class="reveal d1">Luxury is not just a fragrance. <span class="gold">It's an identity.</span></h2>
       <div class="divider reveal d1"></div>
-      <p class="lead reveal d2">VERSIS was born from a simple belief: a person is remembered by their personality, their confidence, and the fragrance they leave behind. Every bottle blends rich amber, warm vanilla and sensual woody notes into a scent that speaks for you, even in silence.</p>
+      <p class="lead reveal d2">VERSIS was born from a simple belief: real style is silent, but your fragrance speaks louder. We set out to create perfumes that feel truly premium, without the luxury-house price tag.</p>
+      <p class="lead reveal d2" style="margin-top:16px">Every bottle blends rich amber, warm vanilla and sensual woody notes into a scent that speaks for you, even in silence. Made for people who want to be remembered.</p>
       <div class="stats reveal d3">
-        <div class="stat"><b class="gold">02</b><small>Signature Scents</small></div>
-        <div class="stat"><b class="gold">100<span style="font-size:.5em">ml</span></b><small>Eau de Parfum</small></div>
+        <div class="stat"><b class="gold" data-count="2" data-pad="2">00</b><small>Signature Scents</small></div>
+        <div class="stat"><b class="gold"><span data-count="100">0</span><span style="font-size:.5em">ml</span></b><small>Eau de Parfum</small></div>
         <div class="stat"><b class="gold">∞</b><small>Lasting Memories</small></div>
       </div>
     </div>
   </div>
 </section>
 
+<div class="duo">
+  <a href="collection.html#smoked-vanilla">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1200&q=72" alt="Man in a suit">
+    <div class="txt"><p class="eyebrow">For Him</p><h3>Bold. <span class="gold">Unapologetic.</span></h3><p>Smoked Vanilla. For the man who doesn't follow trends, he sets them.</p><span class="more">Discover Smoked Vanilla</span></div>
+  </a>
+  <a href="collection.html#velvet-blush">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1675294294829-9d071dd6bd62?auto=format&fit=crop&w=1200&q=72" alt="Woman in an elegant dress">
+    <div class="txt"><p class="eyebrow">For Her</p><h3>Soft. <span class="gold">Unforgettable.</span></h3><p>Velvet Blush. Grace that stays in the room long after she has left.</p><span class="more">Discover Velvet Blush</span></div>
+  </a>
+</div>
+
 <section>
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow reveal">The Ritual</p>
+      <h2 class="reveal d1">How to Wear <span class="gold">VERSIS</span></h2>
+      <div class="divider reveal d1"></div>
+      <p class="lead reveal d2">A few small habits make your fragrance last longer and project beautifully.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="circle"><svg class="draw" viewBox="0 0 64 64"><rect pathLength="1" x="22" y="24" width="24" height="32" rx="4"/><rect pathLength="1" x="28" y="14" width="12" height="10" rx="1"/><path pathLength="1" d="M15 16l-6-3M15 21H7M15 26l-6 3"/><path pathLength="1" d="M27 40h14"/></svg></div><h4>Spray</h4><p>Hold the bottle 10–15 cm away from your skin.</p></div>
+      <div class="step reveal d1"><div class="circle"><svg class="draw" viewBox="0 0 64 64"><path pathLength="1" d="M4 38c12-4 24-4 34-2l22 5"/><path pathLength="1" d="M4 50c12-2 24-2 34 0l22 3"/><circle pathLength="1" cx="30" cy="44" r="3"/><path pathLength="1" d="M30 30v-9M23 32l-5-6M37 32l5-6"/></svg></div><h4>Pulse Points</h4><p>Apply on wrists and inner elbows, where skin is warm.</p></div>
+      <div class="step reveal d2"><div class="circle"><svg class="draw" viewBox="0 0 64 64"><path pathLength="1" d="M22 6c-7 9-7 21 2 27 2 7 0 15-7 24"/><path pathLength="1" d="M42 6c5 11 3 22-4 28 0 8 4 15 11 21"/><circle pathLength="1" cx="31" cy="42" r="3"/><path pathLength="1" d="M31 30v-6M25 33l-4-4M37 33l4-4"/></svg></div><h4>Neck &amp; Ears</h4><p>A spritz on the neck and behind the ears for a lasting trail.</p></div>
+      <div class="step reveal d3"><div class="circle"><svg class="draw" viewBox="0 0 64 64"><path pathLength="1" d="M16 8h32M16 56h32"/><path pathLength="1" d="M20 8c0 16 24 18 24 24S20 40 20 56"/><path pathLength="1" d="M44 8c0 16-24 18-24 24s24 8 24 24"/></svg></div><h4>Don't Rub</h4><p>Let it dry naturally so the notes unfold as intended.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
   <div class="container">
     <div class="center">
       <p class="eyebrow reveal">The VERSIS Promise</p>
@@ -120,16 +198,38 @@
   </div>
 </section>
 
-<section class="cta">
+<section>
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow reveal">@versis_perfume</p>
+      <h2 class="reveal d1">The World of <span class="gold">VERSIS</span></h2>
+    </div>
+    <div class="gallery">
+      <a class="img reveal" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1529223720180-6baa28016aa7?auto=format&fit=crop&w=700&q=72" alt=""></a>
+      <a class="img reveal d1" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1659608300925-d8ff7643ee5d?auto=format&fit=crop&w=600&q=72" alt=""></a>
+      <a class="img reveal d2" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1518343161123-c7e9ab4dc4da?auto=format&fit=crop&w=600&q=72" alt=""></a>
+      <a class="img reveal d1" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1547070451-ce386c65160a?auto=format&fit=crop&w=900&q=72" alt=""></a>
+      <a class="img reveal d2" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1557982780-d68d843c32ab?auto=format&fit=crop&w=600&q=72" alt=""></a>
+      <a class="img reveal d3" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1541724673942-6b2993cf1c81?auto=format&fit=crop&w=700&q=72" alt=""></a>
+      <a class="img reveal d2" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1545873509-33e944ca7655?auto=format&fit=crop&w=600&q=72" alt=""></a>
+      <a class="img reveal d3" href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1615423525118-a7e9ede8b680?auto=format&fit=crop&w=600&q=72" alt=""></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta cta-gold">
+  <div class="bg" data-speed="0.15" style="background-image:url(https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?auto=format&fit=crop&w=1800&q=72)"></div>
   <div class="container">
     <p class="eyebrow reveal">Your Fragrance. Your Vibe.</p>
     <h2 class="reveal d1">Discover Your <span class="gold">Signature Scent</span></h2>
+    <p class="lead reveal d2" style="margin:20px auto 0">Order on WhatsApp in under a minute. We'll help you pick the perfect fragrance.</p>
     <div class="hero-actions reveal d2">
       <a href="https://wa.me/919311794300?text=Hello%20VERSIS%20Perfumes%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn btn-solid">Order on WhatsApp</a>
       <a href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener" class="btn btn-ghost">Follow on Instagram</a>
     </div>
   </div>
-</section></main>
+</section>
+</main>
 <footer>
   <div class="container">
     <div class="foot-grid">
@@ -160,6 +260,6 @@
 <a class="wa-float" href="https://wa.me/919311794300?text=Hello%20VERSIS%20Perfumes%2C%20I%20want%20to%20know%20more%20about%20your%20fragrances." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

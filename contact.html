@@ -12,9 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
+<div class="ptrans"></div><div class="cursor"></div><div class="cursor-dot"></div>
 <div class="loader"><span class="gold">VS</span></div>
 <header class="nav">
   <div class="container">
@@ -32,11 +33,26 @@
 </header>
 <main>
 <section class="page-hero center">
-  <div class="container">
+  <div class="hero-bg" data-speed="0.2" style="background-image:url(https://images.unsplash.com/photo-1529223720180-6baa28016aa7?auto=format&fit=crop&w=1800&q=72);opacity:.22"></div>
+  <div class="container" style="position:relative;z-index:2">
     <p class="eyebrow reveal">Get in Touch</p>
-    <h1 class="reveal d1">Make an <em class="gold">Enquiry</em></h1>
+    <h1 class="split reveal">Make an <em class="gold">Enquiry</em></h1>
     <div class="divider reveal d1"></div>
     <p class="lead reveal d2">Orders, bulk &amp; gifting, or questions about our fragrances. We'd love to hear from you.</p>
+  </div>
+</section>
+
+<section style="padding-bottom:60px">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow reveal">How It Works</p>
+      <h2 class="reveal d1">Order in <span class="gold">3 Easy Steps</span></h2>
+    </div>
+    <div class="order-steps">
+      <div class="ostep reveal"><span class="n">01</span><svg class="draw" viewBox="0 0 64 64"><rect pathLength="1" x="22" y="24" width="24" height="32" rx="4"/><rect pathLength="1" x="28" y="14" width="12" height="10" rx="1"/><path pathLength="1" d="M15 16l-6-3M15 21H7M15 26l-6 3"/><path pathLength="1" d="M27 40h14"/></svg><h4>Choose Your Scent</h4><p>Pick Smoked Vanilla, Velvet Blush, or the combo of both.</p></div>
+      <div class="ostep reveal d1"><span class="n">02</span><svg class="draw" viewBox="0 0 64 64"><path pathLength="1" d="M56 30c0 12-11 21-24 21-4 0-8-1-11-2L8 54l4-11c-3-4-4-8-4-13C8 18 19 9 32 9s24 9 24 21z"/><path pathLength="1" d="M20 26h24M20 34h16"/></svg><h4>Send an Enquiry</h4><p>Fill the form below or message us directly on WhatsApp.</p></div>
+      <div class="ostep reveal d2"><span class="n">03</span><svg class="draw" viewBox="0 0 64 64"><path pathLength="1" d="M8 22L32 10l24 12v24L32 58 8 46z"/><path pathLength="1" d="M8 22l24 12 24-12M32 34v24"/><path pathLength="1" d="M20 16l24 12"/></svg><h4>Get It Delivered</h4><p>We confirm your order and deliver it to your doorstep.</p></div>
+    </div>
   </div>
 </section>
 
@@ -59,6 +75,7 @@
           <div><small>Instagram</small><a href="https://www.instagram.com/versis_perfume/" target="_blank" rel="noopener">@versis_perfume</a></div>
         </div>
       </div>
+      <div class="img reveal d3" style="aspect-ratio:16/11;margin-top:40px"><img loading="lazy" src="https://images.unsplash.com/photo-1594896733292-9a77b5809c63?auto=format&fit=crop&w=800&q=72" alt="Golden amber texture"><span class="cap">Luxury in Every Drop</span></div>
     </div>
 
     <form class="enquiry reveal d1" novalidate>
@@ -92,7 +109,24 @@
       <p class="form-note">Your enquiry opens in WhatsApp so we can reply instantly.</p>
     </form>
   </div>
-</section></main>
+</section>
+
+<section class="story">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow reveal">Questions</p>
+      <h2 class="reveal d1">Frequently <span class="gold">Asked</span></h2>
+    </div>
+    <div class="faq reveal d2">
+      <details open><summary>How do I place an order?</summary><p>Tap any "Order on WhatsApp" button or fill the enquiry form above. Our team will confirm the price, availability and delivery details with you on WhatsApp.</p></details>
+      <details><summary>Which fragrance should I choose?</summary><p>Smoked Vanilla is bold, warm and smoky, ideal for men and evening wear. Velvet Blush is soft, floral and feminine, perfect for day and night. Not sure? Message us and we'll help you pick.</p></details>
+      <details><summary>Do you deliver across India?</summary><p>Share your city and pincode in the enquiry and we'll confirm delivery options and timelines for your location.</p></details>
+      <details><summary>Can I order for gifting or in bulk?</summary><p>Yes. We take couple combos, festive gifting and corporate orders. Select "Bulk / Corporate Gifting" in the form and tell us the quantity.</p></details>
+      <details><summary>How can I make my perfume last longer?</summary><p>Apply on moisturised skin at pulse points (wrists, neck, behind the ears), let it dry without rubbing, and store the bottle away from direct sunlight and heat.</p></details>
+    </div>
+  </div>
+</section>
+</main>
 <footer>
   <div class="container">
     <div class="foot-grid">
@@ -123,6 +157,6 @@
 <a class="wa-float" href="https://wa.me/919311794300?text=Hello%20VERSIS%20Perfumes%2C%20I%20want%20to%20know%20more%20about%20your%20fragrances." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
