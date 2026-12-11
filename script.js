@@ -31,7 +31,7 @@
       '<text x="110" y="270" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="13" letter-spacing="4" fill="url(#' + i + 'g)">VERSIS</text>' +
       '<line x1="78" y1="279" x2="142" y2="279" stroke="url(#' + i + 'g)" stroke-width=".6"/>' +
       '<text x="110" y="292" text-anchor="middle" font-family="Jost,sans-serif" font-size="6.5" letter-spacing="1.6" fill="#ece6da">' + p.label + '</text>' +
-      '<text x="110" y="302" text-anchor="middle" font-family="Jost,sans-serif" font-size="4.5" letter-spacing="1.5" fill="#9c9384">' + p.sub + ' · 100 ML</text>' +
+      '<text x="110" y="302" text-anchor="middle" font-family="Jost,sans-serif" font-size="4.5" letter-spacing="1.5" fill="#9c9384">' + p.sub + ' · 50 ML</text>' +
       '</svg>';
   }
   document.querySelectorAll("[data-bottle]").forEach(function (el) {
