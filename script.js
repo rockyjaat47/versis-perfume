@@ -226,3 +226,29 @@
   });
   addEventListener("pageshow", function () { pt.classList.remove("on"); });
 })();
+
+// hero product slider
+(function () {
+  var hs = document.getElementById("hs");
+  if (!hs) return;
+  var slides = hs.querySelectorAll(".hs-slide"), cur = 0, timer, bar = hs.querySelector(".hs-bar i"), num = hs.querySelector(".hs-cur");
+  function go(n) {
+    slides[cur].classList.remove("active");
+    cur = (n + slides.length) % slides.length;
+    slides[cur].classList.add("active");
+    hs.setAttribute("data-theme", slides[cur].dataset.theme);
+    num.textContent = String(cur + 1).padStart(2, "0");
+    bar.classList.remove("run"); void bar.offsetWidth; bar.classList.add("run");
+    clearTimeout(timer); timer = setTimeout(function () { go(cur + 1); }, 6000);
+  }
+  hs.querySelector(".hs-next").addEventListener("click", function () { go(cur + 1); });
+  hs.querySelector(".hs-prev").addEventListener("click", function () { go(cur - 1); });
+  var sx = null;
+  hs.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  hs.addEventListener("touchend", function (e) {
+    if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; sx = null;
+    if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1));
+  });
+  hs.setAttribute("data-theme", "vanilla");
+  requestAnimationFrame(function () { go(0); });
+})();
