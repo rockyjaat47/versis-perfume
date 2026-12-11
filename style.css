@@ -610,3 +610,52 @@ svg.bottle{width:auto;max-width:none;aspect-ratio:220/400}
 .p-visual.real .num,.p-visual.real .for{z-index:2}
 .hs-arch{width:min(420px,80%,44vh)}
 .face-img img{object-position:center 58%}.face{min-height:80vh}
+
+/* ===================== v5 logo + whatsapp ===================== */
+.logo-img{width:48px;height:auto;mix-blend-mode:screen;display:block}
+.logo-text{font-size:1.15rem}
+.loader img{width:min(260px,60vw);mix-blend-mode:screen;animation:lp2 1.4s ease-in-out infinite alternate}
+@keyframes lp2{from{opacity:.55;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+.foot-logo img{width:170px;mix-blend-mode:screen;margin-left:-14px}
+
+.topbar{position:fixed;top:0;left:0;right:0;z-index:55;height:38px;background:linear-gradient(90deg,#0f3d2a,#128c4a 50%,#0f3d2a);border-bottom:1px solid rgba(212,175,95,.35);transition:transform .4s}
+.topbar a{height:100%;display:flex;align-items:center;justify-content:center;gap:10px;font-size:.76rem;letter-spacing:.12em;color:#fff}
+.topbar svg{width:17px;fill:#fff;flex:0 0 auto}
+.topbar b{font-weight:500;letter-spacing:.08em;color:#fff}
+.topbar .tb-cta{font-size:.66rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold2);border-left:1px solid rgba(255,255,255,.3);padding-left:12px;margin-left:4px}
+.topbar a:hover .tb-cta{color:#fff}
+.nav{top:38px}
+.nav.scrolled{top:0}
+body.tb-hide .topbar{transform:translateY(-100%)}
+
+.wa-pop{position:fixed;inset:0;z-index:170;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;transition:opacity .4s}
+.wa-pop[hidden]{display:none}
+.wa-pop.show{opacity:1}
+.wa-pop-card{position:relative;width:min(440px,100%);background:linear-gradient(180deg,#14110c,#0a0907);border:1px solid rgba(212,175,95,.45);padding:46px 36px 34px;text-align:center;box-shadow:0 30px 90px rgba(0,0,0,.8);transform:translateY(30px) scale(.96);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.wa-pop.show .wa-pop-card{transform:none}
+.wa-pop-card::before{content:"";position:absolute;inset:8px;border:1px solid rgba(212,175,95,.12);pointer-events:none}
+.wa-pop-x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--muted);font-size:2rem;line-height:1;cursor:pointer;z-index:2}
+.wa-pop-x:hover{color:var(--gold2)}
+.wa-pop-logo{width:90px;margin:0 auto 14px;mix-blend-mode:screen}
+.wa-pop-card h3{font-size:1.9rem;margin:8px 0 12px}
+.wa-pop-txt{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+.wa-pop-num{display:block;font-family:var(--serif);font-size:2.2rem;font-weight:500;letter-spacing:.03em;margin-bottom:24px}
+.wa-pop-actions{display:flex;flex-direction:column;gap:12px;position:relative;z-index:1}
+.wa-pop-actions .btn{justify-content:center;width:100%}
+.wa-pop-actions .btn svg{width:18px;fill:#120e05}
+.wa-pop-note{margin-top:18px;font-size:.66rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+
+@media(max-width:760px){
+  .topbar{height:34px}
+  .topbar a{font-size:.72rem;gap:8px}
+  .topbar .tb-long{display:none}
+  .topbar .tb-cta{font-size:.6rem;padding-left:8px}
+  .nav{top:34px}
+  .logo-img{width:40px}
+  .logo-text{font-size:1rem}
+  .wa-pop-card{padding:40px 22px 28px}
+  .wa-pop-num{font-size:1.9rem}
+}
+.hs-slide{padding-top:110px}
+@media(max-width:980px){.hs-slide{padding-top:140px}}
+@media(max-width:600px){.hs-slide{padding-top:124px}}

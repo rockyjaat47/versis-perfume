@@ -252,3 +252,26 @@
   hs.setAttribute("data-theme", "vanilla");
   requestAnimationFrame(function () { go(0); });
 })();
+
+// WhatsApp topbar hide-on-scroll + popup
+(function () {
+  addEventListener("scroll", function () { document.body.classList.toggle("tb-hide", scrollY > 40); }, { passive: true });
+  var pop = document.querySelector(".wa-pop");
+  if (!pop) return;
+  function open() {
+    pop.hidden = false; requestAnimationFrame(function () { pop.classList.add("show"); });
+    try { sessionStorage.setItem("vsWaPop", "1"); } catch (e) {}
+  }
+  function close() { pop.classList.remove("show"); setTimeout(function () { pop.hidden = true; }, 400); }
+  pop.querySelector(".wa-pop-x").addEventListener("click", close);
+  pop.addEventListener("click", function (e) { if (e.target === pop) close(); });
+  addEventListener("keydown", function (e) { if (e.key === "Escape" && !pop.hidden) close(); });
+  pop.querySelector(".wa-pop-copy").addEventListener("click", function () {
+    var b = this, num = "+91 93117 94300";
+    (navigator.clipboard ? navigator.clipboard.writeText(num) : Promise.reject()).then(function () { b.textContent = "Copied ✓"; }, function () { b.textContent = num; });
+    setTimeout(function () { b.textContent = "Copy Number"; }, 2200);
+  });
+  var seen = false; try { seen = sessionStorage.getItem("vsWaPop") === "1"; } catch (e) {}
+  if (!seen) setTimeout(open, 3500);
+  window.versisWaPop = open;
+})();
